@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+    <div class="container">
+        <div id="display">0</div>
+        <div class="btn">
+            <div class="numbers">
+                <button class="number btn-1">1</button>
+                <button class="number btn-2">2</button>
+                <button class="number btn-3">3</button>
+                <button class="number btn-4">4</button>
+                <button class="number btn-5">5</button>
+                <button class="number btn-6">6</button>
+                <button class="number btn-7">7</button>
+                <button class="number btn-8">8</button>
+                <button class="number btn-9">9</button>
+                <button class="number btn-0">0</button>
+            </div>
+
+            <div class="operator">
+                <button class="btn-sum">+</button>
+                <button class="btn-subtract">-</button>
+                <button class="btn-multiply">*</button>
+                <button class="btn-divide">/</button>
+            </div>
+        
+            <div class="function">
+                <button id="clear">Clear</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const display = document.querySelector("#display");
+        const numbBtn = document.querySelectorAll(".btn .numbers .number");
+        const operator = document.querySelector(".operator");
+        // const functions = document.querySelector();
+        // display.textContent = "0";
+
+        numbBtn.forEach(button => {
+            button.addEventListener("click", ()=> {
+                if (display.textContent === "0") {  
+                    display.textContent = button.textContent;
+                } else {
+                    display.textContent += button.textContent;
+                } 
+            })
+        })
+
+        // operator.addEventListener("click", ()=> {
+        //         if (display.textContent === "0") {
+        //             alert("Invalid")
+        //         } else {
+        //             display.textContent += button.textContent;
+        //         } 
+        //     })
+        
+
+    </script>
+</body>
+</html>
